@@ -1,5 +1,7 @@
 # Pytest CI GitHub Actions
 
+![Pytest CI](https://github.com/dianwei0904/pytest-ci-github-actions/actions/workflows/pytest-ci.yml/badge.svg)
+
 This project demonstrates a basic Python pytest automation project integrated with GitHub Actions CI.
 
 ## Project Goal
